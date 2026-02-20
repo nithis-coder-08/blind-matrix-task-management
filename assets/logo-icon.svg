@@ -1,0 +1,8 @@
+
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Solid Blue Background for the App Icon -->
+  <rect width="1024" height="1024" rx="224" fill="#2563eb"/>
+  
+  <!-- Stylish White Checkmark -->
+  <path d="M280 500 L440 660 L780 320" stroke="white" stroke-width="80" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

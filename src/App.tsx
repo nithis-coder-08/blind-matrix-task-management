@@ -8,6 +8,7 @@ import { loadTasksFromDb } from './store/taskSlice';
 import { useNetworkSync } from './hooks/useNetworkSync';
 import { openDatabase } from './services/database';
 import { SyncingBadge } from './components/SyncingBadge';
+import BootSplash from 'react-native-bootsplash';
 
 function AppContent(): React.JSX.Element {
   useNetworkSync();
@@ -20,7 +21,7 @@ function AppContent(): React.JSX.Element {
 
   return (
     <View style={{ flex: 1, backgroundColor: '#ffffff' }}>
-      <NavigationContainer>
+      <NavigationContainer onReady={() => BootSplash.hide({ fade: true })}>
         <StatusBar barStyle="dark-content" backgroundColor="#ffffff" />
         <RootNavigator />
       </NavigationContainer>
